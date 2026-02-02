@@ -1,0 +1,367 @@
+[
+  {
+    "id": 1,
+    "product_name": "Nike Air Max Sneaker",
+    "category": "Footwear",
+    "price": 8999,
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "product_name": "Sony Bravia 4K TV",
+    "category": "TV and Appliances",
+    "price": 45000,
+    "image_url": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600",
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "product_name": "White Cotton T-Shirt",
+    "category": "Fashion",
+    "price": 999,
+    "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600",
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "product_name": "Gaming Mouse RGB",
+    "category": "Electronics",
+    "price": 2500,
+    "image_url": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "product_name": "PS5 DualSense Controller",
+    "category": "Games",
+    "price": 5999,
+    "image_url": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600",
+    "rating": 4.9
+  },
+  {
+    "id": 6,
+    "product_name": "Adidas Running Shoes",
+    "category": "Footwear",
+    "price": 6500,
+    "image_url": "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600",
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "product_name": "Modern Microwave Oven",
+    "category": "TV and Appliances",
+    "price": 12000,
+    "image_url": "https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?w=600",
+    "rating": 4.3
+  },
+  {
+    "id": 8,
+    "product_name": "Blue Denim Jacket",
+    "category": "Fashion",
+    "price": 3500,
+    "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600",
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "product_name": "Apple Watch Series 8",
+    "category": "Electronics",
+    "price": 42000,
+    "image_url": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600",
+    "rating": 4.1
+  },
+  {
+    "id": 10,
+    "product_name": "Nintendo Switch OLED",
+    "category": "Games",
+    "price": 32000,
+    "image_url": "https://images.unsplash.com/photo-1531525645387-7f14be1bdbbd?w=600",
+    "rating": 4.8
+  },
+ 
+  {
+    "id": 12,
+    "product_name": "Double Door Refrigerator",
+    "category": "TV and Appliances",
+    "price": 28000,
+    "image_url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600",
+    "rating": 4.4
+  },
+  {
+    "id": 13,
+    "product_name": "Casual Polo Shirt",
+    "category": "Fashion",
+    "price": 1200,
+    "image_url": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=600",
+    "rating": 4.3
+  },
+  {
+    "id": 14,
+    "product_name": "Mechanical Keyboard RGB",
+    "category": "Electronics",
+    "price": 4999,
+    "image_url": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=600",
+    "rating": 4.8
+  },
+  {
+    "id": 15,
+    "product_name": "Xbox Series X Controller",
+    "category": "Games",
+    "price": 5400,
+    "image_url": "https://images.unsplash.com/photo-1605647540924-852290f6b0d5?w=600",
+    "rating": 4.7
+  },
+  {
+    "id": 16,
+    "product_name": "Puma Sport Sneakers",
+    "category": "Footwear",
+    "price": 4500,
+    "image_url": "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600",
+    "rating": 4.4
+  },
+  {
+    "id": 17,
+    "product_name": "Washing Machine Fully Auto",
+    "category": "TV and Appliances",
+    "price": 35000,
+    "image_url": "https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?w=600",
+    "rating": 4.6
+  },
+  {
+    "id": 18,
+    "product_name": "Slim Fit Blue Jeans",
+    "category": "Fashion",
+    "price": 2499,
+    "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600",
+    "rating": 4.4
+  },
+  {
+    "id": 19,
+    "product_name": "Noise Smartwatch",
+    "category": "Electronics",
+    "price": 3200,
+    "image_url": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600",
+    "rating": 4.1
+  },
+  {
+    "id": 20,
+    "product_name": "Cyberpunk 2077 Game",
+    "category": "Games",
+    "price": 2999,
+    "image_url": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=600",
+    "rating": 4
+  },
+  {
+    "id": 21,
+    "product_name": "Vans Old Skool Shoes",
+    "category": "Footwear",
+    "price": 3999,
+    "image_url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600",
+    "rating": 4.6
+  },
+  {
+    "id": 22,
+    "product_name": "Kitchen Mixer Grinder",
+    "category": "TV and Appliances",
+    "price": 4500,
+    "image_url": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=600",
+    "rating": 4.2
+  },
+  {
+    "id": 23,
+    "product_name": "Leather Biker Jacket",
+    "category": "Fashion",
+    "price": 8500,
+    "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600",
+    "rating": 4.7
+  },
+  {
+    "id": 24,
+    "product_name": "Bluetooth Speaker Portable",
+    "category": "Electronics",
+    "price": 2999,
+    "image_url": "https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=600",
+    "rating": 4.5
+  },
+  {
+    "id": 25,
+    "product_name": "Gaming PC RGB Case",
+    "category": "Games",
+    "price": 8500,
+    "image_url": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600",
+    "rating": 4.7
+  },
+  {
+    "id": 26,
+    "product_name": "Converse High Tops",
+    "category": "Footwear",
+    "price": 4200,
+    "image_url": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600",
+    "rating": 4.4
+  },
+  {
+    "id": 28,
+    "product_name": "Men's Cargo Pants",
+    "category": "Fashion",
+    "price": 1800,
+    "image_url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600",
+    "rating": 4.1
+  },
+  {
+    "id": 29,
+    "product_name": "Wireless Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 24900,
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+    "rating": 4.9
+  },
+  {
+    "id": 30,
+    "product_name": "PlayStation 5 Console",
+    "category": "Games",
+    "price": 54900,
+    "image_url": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600",
+    "rating": 4.9
+  },
+  {
+    "id": 31,
+    "product_name": "Reebok Workout Plus",
+    "category": "Footwear",
+    "price": 5500,
+    "image_url": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600",
+    "rating": 4.2
+  },
+  {
+    "id": 32,
+    "product_name": "Electric Water Kettle",
+    "category": "TV and Appliances",
+    "price": 1200,
+    "image_url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600",
+    "rating": 4.3
+  },
+  {
+    "id": 33,
+    "product_name": "Summer Floral Dress",
+    "category": "Fashion",
+    "price": 2200,
+    "image_url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600",
+    "rating": 4.3
+  },
+  {
+    "id": 34,
+    "product_name": "Logitech C922 Webcam",
+    "category": "Electronics",
+    "price": 9500,
+    "image_url": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600",
+    "rating": 4.5
+  },
+  {
+    "id": 35,
+    "product_name": "Gaming Headset Green",
+    "category": "Games",
+    "price": 3500,
+    "image_url": "https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=600",
+    "rating": 4.7
+  },
+  {
+    "id": 36,
+    "product_name": "Skechers GoRun 7",
+    "category": "Footwear",
+    "price": 6200,
+    "image_url": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600",
+    "rating": 4.3
+  },
+  
+  {
+    "id": 38,
+    "product_name": "Cotton Hoodie Grey",
+    "category": "Fashion",
+    "price": 2500,
+    "image_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+    "rating": 4.4
+  },
+  {
+    "id": 39,
+    "product_name": "Crucial 1TB SSD",
+    "category": "Electronics",
+    "price": 7500,
+    "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600",
+    "rating": 4.8
+  },
+  
+  {
+    "id": 41,
+    "product_name": "New Balance 574",
+    "category": "Footwear",
+    "price": 7999,
+    "image_url": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600",
+    "rating": 4.5
+  },
+  {
+    "id": 42,
+    "product_name": "Induction Cooktop",
+    "category": "TV and Appliances",
+    "price": 3200,
+    "image_url": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600",
+    "rating": 4.2
+  },
+  {
+    "id": 43,
+    "product_name": "Ray-Ban Sunglasses",
+    "category": "Fashion",
+    "price": 8200,
+    "image_url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
+    "rating": 4.6
+  },
+  {
+    "id": 44,
+    "product_name": "TP-Link Router",
+    "category": "Electronics",
+    "price": 4500,
+    "image_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600",
+    "rating": 4.6
+  },
+  {
+    "id": 45,
+    "product_name": "Razer Gaming Mouse",
+    "category": "Games",
+    "price": 4200,
+    "image_url": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
+    "rating": 4.7
+  },
+ 
+  
+  {
+    "id": 48,
+    "product_name": "Canvas Backpack Brown",
+    "category": "Fashion",
+    "price": 2100,
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
+    "rating": 4.3
+  },
+  {
+    "id": 49,
+    "product_name": "Anker Power Bank",
+    "category": "Electronics",
+    "price": 3500,
+    "image_url": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600",
+    "rating": 4.5
+  },
+  {
+    "id": 50,
+    "product_name": "Minecraft (Nintendo Switch)",
+    "category": "Games",
+    "price": 1999,
+    "image_url": "https://images.unsplash.com/photo-1531525645387-7f14be1bdbbd?w=600",
+    "rating": 4.8
+  },
+  {
+    "id": 1769509311009,
+    "product_name": "shoe here",
+    "category": "Footwear",
+    "price": 2000,
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+    "rating": 5
+  }
+]
